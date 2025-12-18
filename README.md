@@ -1,3 +1,14 @@
+# Better Lyrics Discord Icon
+
+Animated looping Discord server icon for Better Lyrics. Built with Remotion.
+
+- 512x512, 50fps, 200 frames (4 seconds)
+- Phases: static intro, shimmer effect, scale/rotate/blur outro, seamless loop transition
+- Run `pnpm remotion` to preview in Remotion Studio
+- Run `pnpm render` to export
+
+---
+
 <img src="https://github.com/remotion-dev/template-next/assets/1629785/9092db5f-7c0c-4d38-97c4-5f5a61f5cc098" />
 <br/>
 <br/>
